@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.foxaway/foxaway",
+  "title": "FoxAway",
+  "description": "Cheap flights from Russia and the CIS: fares, price calendars, deals, visas and trip briefs.",
+  "repository": {
+    "url": "https://github.com/evgertner/foxaway-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "websiteUrl": "https://foxaway.app/go/rq33s",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://foxaway.app/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://foxaway.app/assets/img/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,31 @@
+## FoxAway Trip · FoxAway
+
+Можно сравнить даты перелета, выбрать направление или посчитать расходы в поездке.
+
+**Скачайте один ZIP** и [загрузите его в Claude](https://claude.ai/plugins/new/upload). Распаковывать архив не нужно.
+
+- Если коннектор [foxaway.app](https://foxaway.app/) уже подключен, [скачайте навык](https://github.com/evgertner/foxaway-mcp/releases/download/claude-trip-v1.0.0/foxaway-trip-skill.zip).
+- Если подключаете впервые, [скачайте плагин с коннектором](https://github.com/evgertner/foxaway-mcp/releases/download/claude-trip-v1.0.0/foxaway-trip-plugin.zip). Проверьте адрес `https://foxaway.app/mcp` и разрешите подключение в Claude.
+
+Откройте новый чат и спросите
+
+> Еду один в Лиссабон в мае на три дня. Сколько заложить на еду и городской транспорт без отеля и трансфера? Покажи расходы за день и за всю поездку.
+
+Для поиска не нужен аккаунт FoxAway. Не указывайте личные и платежные данные. Цены могут измениться. [Как обрабатываются данные](https://foxaway.app/privacy/)
+
+### Claude Code
+
+Для установки через терминал выполните команды и перезапустите Claude Code. ZIP в этом случае не нужен.
+
+```sh
+claude plugin marketplace add 'https://github.com/evgertner/foxaway-mcp.git#claude-marketplace-v1'
+claude plugin install foxaway-trip@foxaway-app
+```
+
+Лицензия MIT распространяется на инструкции, документацию и конфигурацию. Права на название, логотип, сервер и данные сервиса остаются у их владельцев.
+
+---
+
 # FoxAway MCP
 
 **English** · [Русский](#русский)

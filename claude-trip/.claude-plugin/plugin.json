@@ -6,6 +6,5 @@
     "name": "FoxAway"
   },
   "license": "MIT",
-  "privacyPolicyUrl": "https://foxaway.app/privacy/",
-  "icon": ".claude-plugin/icon.png"
+  "privacyPolicyUrl": "https://foxaway.app/privacy/"
 }

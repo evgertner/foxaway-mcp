@@ -6,5 +6,12 @@
     "name": "FoxAway"
   },
   "license": "MIT",
-  "privacyPolicyUrl": "https://foxaway.app/privacy/"
+  "privacyPolicyUrl": "https://foxaway.app/privacy/",
+  "displayName": "FoxAway Trip",
+  "keywords": [
+    "авиабилеты",
+    "календарь цен",
+    "бюджет поездки",
+    "отслеживание цен"
+  ]
 }

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "foxaway-app": {
+      "type": "http",
+      "url": "https://foxaway.app/mcp"
+    }
+  }
+}

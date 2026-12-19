@@ -1,0 +1,9 @@
+{
+  "name": "foxaway-trip",
+  "version": "1.0.0",
+  "description": "Сравнивает даты перелета, помогает выбрать направление и оценить расходы на месте.",
+  "author": {
+    "name": "FoxAway"
+  },
+  "license": "MIT"
+}
